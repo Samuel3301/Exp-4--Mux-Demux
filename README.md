@@ -1,5 +1,6 @@
 # Exp-4-Mux-Demux
 # Design and Verification of 2:1 Multiplexer and 1:2 Demultiplexer
+DATE: 9/10/2026
 ## Aim
 To design and verify a 2:1 Multiplexer and a 1:2 Demultiplexer using Verilog HDL.
 ## Theory / Synopsis
@@ -84,6 +85,8 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-30 at 8 15 36 PM" src="https://github.com/user-attachments/assets/aed8b78d-2ac9-4653-a276-28f8d666c5c6" />
+
 
 
 ## Viva-Voce Questions
